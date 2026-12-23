@@ -6,7 +6,7 @@ import subprocess
 import pytest
 from django.test import AsyncClient, Client, override_settings
 
-import eyalsec_guard
+from django_rasp import _guard
 
 
 @pytest.fixture
@@ -14,7 +14,7 @@ def summaries():
     got = []
     with override_settings(RASP_ON_REQUEST=got.append):
         yield got
-    eyalsec_guard.uninstall()
+    _guard.uninstall()
 
 
 def b64pickle(obj):

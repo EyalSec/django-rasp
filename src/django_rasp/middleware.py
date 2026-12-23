@@ -1,4 +1,4 @@
-"""Django middleware: request-scoped reporting and blocking with eyalsec-guard."""
+"""Django middleware: request-scoped reporting and blocking."""
 
 from __future__ import annotations
 

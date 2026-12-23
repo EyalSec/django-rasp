@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-rasp"
-version = "0.1.0"
-description = "RASP for Django: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
+version = "0.1.1"
+description = "Runtime application self-protection (RASP) for Django: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "EyalSec", email = "support@eyalsec.com"}]
 requires-python = ">=3.9"
-dependencies = ["eyalsec-guard>=0.1.2", "Django>=4.2"]
-keywords = ["rasp", "runtime application self-protection", "django", "python security", "eyalsec", "es-python", "django middleware", "command injection", "code injection", "pickle", "ssrf", "appsec"]
+dependencies = ["Django>=4.2"]
+keywords = ["rasp", "runtime-application-self-protection", "runtime application self-protection", "in-app-firewall", "waf", "security", "python-security", "appsec", "application-security", "django", "django-middleware", "command-injection", "code-injection", "insecure-deserialization", "pickle", "ssrf", "audit-hooks", "eyalsec", "es-python"]
 classifiers = [
   "Environment :: Web Environment",
   "Framework :: Django",
@@ -40,10 +40,13 @@ test = ["pytest"]
 
 [project.urls]
 Homepage = "https://github.com/EyalSec/django-rasp"
+Documentation = "https://github.com/EyalSec/django-rasp#readme"
 Source = "https://github.com/EyalSec/django-rasp"
 Issues = "https://github.com/EyalSec/django-rasp/issues"
-"Django runtime protection" = "https://eyalsec.com/docs/django-rasp"
-"es-python" = "https://eyalsec.com"
+Changelog = "https://github.com/EyalSec/django-rasp/blob/main/CHANGELOG.md"
+Related = "https://eyalsec.com/docs/python-security-tools"
+"es-python: RASP for Django" = "https://eyalsec.com/docs/django-rasp"
+"EyalSec documentation" = "https://eyalsec.com/docs"
 
 [tool.setuptools.packages.find]
 where = ["src"]
