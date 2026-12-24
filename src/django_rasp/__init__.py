@@ -8,6 +8,6 @@ request makes is reported with the request that caused it. Set
 
 from ._core import CATEGORIES, DEFAULT_BLOCK, GuardBlocked, RequestContext, Settings, current_request
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 __all__ = ["CATEGORIES", "DEFAULT_BLOCK", "GuardBlocked", "RequestContext",
            "Settings", "current_request", "__version__"]
